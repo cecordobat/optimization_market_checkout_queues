@@ -10,9 +10,9 @@ env/
 ENV/
 
 # Generated outputs
-data/*
-!data/.gitkeep
-figures/*
-!figures/.gitkeep
-results/*
-!results/.gitkeep
+#data/*
+#!data/.gitkeep
+#figures/*
+#!figures/.gitkeep
+#results/*
+#!results/.gitkeep
