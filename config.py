@@ -14,3 +14,6 @@ WARM_UP_PROPORTION = 0.20
 CONFIDENCE_LEVEL = 0.95
 MAXIMUM_MEAN_WAITING_TIME = 1.0
 RANDOM_SEED = 42
+
+# Illustrative cost only: replace with the real cost when it is available.
+CHECKOUT_COST_PER_HOUR = 1.0

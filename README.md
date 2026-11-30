@@ -26,23 +26,36 @@ Use Python 3.10 or later. Install the dependencies with:
 python -m pip install -r requirements.txt
 ```
 
-Run the project entry point with:
+Run the full experiment and create its figures and tables with:
 
 ```text
 python main.py
 ```
 
-The analytical model, simulation, analysis, and optimization are not
-implemented yet; this initial scaffold only establishes project structure and
-configuration.
+The run can take several minutes because it performs the configured number of
+replications for each queue discipline.
+
+## Generated files
+
+The program saves figures in `figures/` and CSV tables in `results/`.
+The figures include arrival-rate sensitivity, queue-discipline comparison,
+operating cost versus waiting time, exponential histograms, warm-up moving
+average, and theoretical versus simulated results.
+
+The CSV files include replication results, comparison tables, confidence
+intervals, goodness-of-fit tests, customer data, and the cost/waiting-time
+scenarios. Confidence intervals use Student's t distribution.
+
+No real operating cost was supplied, so the cost graph uses an illustrative
+relative index of 1 cost unit per checkout-hour. Change
+`CHECKOUT_COST_PER_HOUR` in `config.py` to use a real value.
 
 ## Project layout
 
 - `config.py`: model parameters and experiment settings
-- `analytical.py`: placeholder for theoretical M/M/c calculations
-- `simulation.py`: placeholder for the SimPy discrete-event simulation
-- `analysis.py`: placeholder for statistical analysis, comparisons,
-  optimization, and visualizations
+- `analytical.py`: theoretical M/M/c calculations
+- `simulation.py`: SimPy discrete-event simulation
+- `analysis.py`: statistical comparison, optimization, and visualizations
 - `main.py`: application entry point
 - `data/`: generated simulation datasets
 - `figures/`: generated charts and diagrams
