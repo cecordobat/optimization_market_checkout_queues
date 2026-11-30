@@ -1,4 +1,4 @@
-"""Model parameters and experiment configuration for Variant 1."""
+"""Model parameters and experiment configuration - Variant 1 PDF Teacher."""
 
 ARRIVAL_RATE = 0.8
 SERVICE_RATE = 0.5
